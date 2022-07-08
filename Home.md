@@ -1,4 +1,4 @@
-Welcome to the Preset-GLAM-JOSM wiki!
+Test, Welcome to the Preset-GLAM-JOSM wiki!
 
 [[page 1]]
 
